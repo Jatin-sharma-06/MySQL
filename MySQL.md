@@ -45,8 +45,19 @@
 
 12: DESC <table-name>;
 
+13: ALTER TABLE <table-name> ADD <column-name> DATATYPE(CONSTRAINT)
+
+14: ALTER TABLE <table-name> DROP COLUMN <column-name>
+
+15: ALTER TABLE <table-name> MODIFY <column-name> NEW-DATATYPE(CONSTRAINT)
+
+16: ALTER TABLE <table-name> RENAME COLUMN <old-column-name> TO <new-column-name>
+
+17: RENAME TABLE <old-table-name> TO <new-table-name>
 
 ----------------------------------------------------------
-KEYS
+KEYS,
 ----------------------------------------------------------
-1. Primary Key: Not null, Each value is unique, One table has only one primary key, Table1's primary is work as foreign key in table2.
+1. Primary Key: Not null, Each value is unique, One table has only one primary key(integrity), Table1's primary is work as foreign key in table2.
+
+2. Foreign Key: Can be null if not parent record available, can have duplicate values, One table have multiple foreign key, References the primary key of another table(referencial integrity).
